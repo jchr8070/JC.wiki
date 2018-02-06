@@ -1,0 +1,7 @@
+Welcome to the JC wiki!
+var name = 'Chris';
+console.log('Hi, my name is %s.', name);
+//Output: Hi, my name is Chris.
+
+console.debug('Hi, my name is %s.', name);
+//Output: Hi, my name is Chris.
